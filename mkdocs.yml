@@ -45,6 +45,7 @@ nav:
   - FastAPI: '!import https://github.com/RamonAlcantaraArceo/petstore-api?branch=main&docs_dir=docs/'
   - React UI: '!import https://github.com/RamonAlcantaraArceo/petstore-ui?branch=main&docs_dir=docs/'
   - gRPC: '!import https://github.com/RamonAlcantaraArceo/petstore-grpc?branch=main'
+  - graphql: '!import https://github.com/RamonAlcantaraArceo/petstore-graphql?branch=dev'
   - MCP: '!import https://github.com/RamonAlcantaraArceo/petstore-mcp?branch=main&docs_dir=docs/'
   - OpenAPI Client Pydantic: '!import https://github.com/RamonAlcantaraArceo/petstore-openapi-client-pydantic?branch=main&keep_docs_dir=true&extra_imports=["README.md"]'
   - Test Python: '!import https://github.com/RamonAlcantaraArceo/petstore-test-python?branch=main&docs_dir=docs/&extra_imports=["framework"]'
@@ -62,6 +63,7 @@ plugins:
             - ../petstore-openapi-client-pydantic
             - ../petstore-mcp
             - ../petstore-grpc
+            - ../petstore-graphql
           options:
             show_source: true
             docstring_style: google
