@@ -22,3 +22,22 @@ For the more details, see: **[Git Worktrees](worktrees.md)**.
 | 🧽 Prune stale         | `git worktree prune`                  |
 | 🔓 Unlock              | `git worktree unlock <path>`          |
 
+## 🧹 Git Reset & Clean — Quick Reference
+
+Git reset and clean commands let you return your working directory to a known, committed state.
+They’re perfect for undoing commits, cleaning up untracked files, removing build artifacts, or restoring the repo to a “fresh clone” state.
+
+For more details, see: **[Git Reset & Clean](reset_clean.md)**.
+
+### 🛠 Common Commands
+
+| Task                                   | Command Example                                   |
+|----------------------------------------|----------------------------------------------------|
+| 🔄 Reset tracked files to last commit  | `git reset --hard HEAD`                            |
+| 💥 Reset to a specific commit (HARD)   | `git reset --hard abc1234`                         |
+| 🟦 Reset to a specific commit (SOFT)   | `git reset --soft HEAD~1`                          |
+| 🧽 Clean untracked files               | `git clean -fd`                                    |
+| 💣 Clean *everything* (incl. ignored)  | `git clean -fdx`                                   |
+| 🧪 Dry‑run clean (preview only)        | `git clean -fdxn`                                  |
+| 🧼 Full cleanup (reset + clean)        | `git reset --hard && git clean -fdx`               |
+
