@@ -68,7 +68,7 @@ mkdocstrings==0.30.1
     # via
     #   mkdocstrings-python
     #   petstore-docs
-mkdocstrings-python==2.0.3
+mkdocstrings-python==2.0.4
     # via mkdocstrings
 mypy-extensions==1.1.0
     # via typing-inspect
