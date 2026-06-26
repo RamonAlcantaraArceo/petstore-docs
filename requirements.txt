@@ -8,7 +8,7 @@ certifi==2026.5.20
     # via requests
 charset-normalizer==3.4.7
     # via requests
-click==8.4.1
+click==8.4.2
     # via mkdocs
 colorama==0.4.6
     # via
