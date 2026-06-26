@@ -19,7 +19,7 @@ dacite==1.9.2
     # via mkdocs-multirepo-plugin
 ghp-import==2.1.0
     # via mkdocs
-griffelib==2.0.2
+griffelib==2.1.0
     # via mkdocstrings-python
 idna==3.16
     # via requests
